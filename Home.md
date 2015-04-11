@@ -1,4 +1,5 @@
-Welcome to the firsttest wiki!
+GitHubのマークダウン記法で書ける。詳細  
+<http://github.github.com/github-flavored-markdown/>
 
 日本語だって書けちゃうよ。
 
@@ -23,5 +24,4 @@ like this
 <http://www.ishilab.net>
 
 [石原研](http://www.ishilab.net)
-
 
