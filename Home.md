@@ -8,6 +8,12 @@ Welcome to the firsttest wiki!
 
 ここで空行を入れました。
 
+プログラムみたいにパラグラフではなく強制的に改行するようにするには、行末に空白を二つ入れる。  
+like this  
+for (;;) {  
+    printf("hello\n");  
+}  
+
 #マークダウンで書いている。
 
 ## マークダウンなWikiなのね。
