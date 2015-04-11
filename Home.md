@@ -18,8 +18,10 @@ like this
         printf("hello\n");  
     }  
 
-# マークダウンで書いている。
+#### H3位の見出しが丁度良いのかな?
 
-## マークダウンなWikiなのね。
+<http://www.ishilab.net>
+
+[石原研](http://www.ishilab.net)
 
 
