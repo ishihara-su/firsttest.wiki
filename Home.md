@@ -13,6 +13,7 @@ Welcome to the firsttest wiki!
 like this  
 
 コードの場合、行頭に半角スペース4つ。
+
     for (;;) {  
         printf("hello\n");  
     }  
